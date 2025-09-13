@@ -1,14 +1,20 @@
-//
-//  main.c
-//  characters
-//
-//  Created by Sanaa Kumar on 13/09/25.
-//
-
 #include <stdio.h>
-
 int main(int argc, const char * argv[]) {
-    // insert code here...
-    printf("Hello, World!\n");
-    return 0;
+    char a;
+    printf("Enter the character =");
+    scanf("%c",&a);
+    if (a>='a' && a<='z'){
+        printf("character is  lowercase ");
+    }
+    else if (a<='Z'&& a>='A'){
+        printf("character is an uppercase");
+    }
+    else if(a>='0'&& a<='9'){
+        printf("character is a digit");
+    }
+        else{
+            printf("character is a special character");
+        }
+    
+return 0;
 }
